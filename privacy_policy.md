@@ -8,10 +8,10 @@ The app works fully offline and does not require account registration.
 We do not collect any personal data.
 In particular, the app does not collect:
 
-Name or surname Fit_Krakow
-Email address info@fitapp.fitness
+Name or surname 
+Email address 
 Phone number
-GPS location Krakow/POLAND
+GPS location 
 Biometric data (beyond what you manually enter)
 Any data that identifies you personally
 
